@@ -1,0 +1,18 @@
+# Большие исходные датасеты (скачиваются отдельно по инструкции в README)
+data/fraudTrain.csv
+data/fraudTest.csv
+*.zip
+
+# Кэш Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Виртуальные окружения и настройки IDE
+venv/
+.venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+
